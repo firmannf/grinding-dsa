@@ -1,3 +1,5 @@
+package solution
+
 func twoSum(nums []int, target int) []int {
     // OPTION 1: Brute force -> O(n^2)
     // Iterate through nums -> loop i -> O(n)
